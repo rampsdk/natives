@@ -1,6 +1,6 @@
 ---
 ns: PED
-naming: corroborated
+naming: verified
 ---
 
 ## APPLY_DAMAGE_TO_PED
@@ -9,6 +9,8 @@ naming: corroborated
 // 0x29C0E72B968EA831
 void APPLY_DAMAGE_TO_PED(Ped ped, int damageAmount, int boneId, Ped pedKiller, BOOL p4, Hash p5);
 ```
+
+Takes `damageAmount` off the ped's health, in the unit of `GET_ENTITY_HEALTH` (measured on a ped with no armour); nothing off an invincible one.
 
 The game's scripts call it like this:
 

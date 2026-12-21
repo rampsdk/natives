@@ -1,16 +1,17 @@
 ---
 ns: CAMERA
-naming: unnamed
+naming: verified
 ---
 
-## _0xF9D89F596FC8A650
+## _SCREEN_FADE_OUT_TAGGED
 
 ```c
 // 0xF9D89F596FC8A650
-void _0xF9D89F596FC8A650(int tag, int durationMs, int r, int g, int b, BOOL p5, int p6, int p7);
+void _SCREEN_FADE_OUT_TAGGED(int tag, int durationMs, int r, int g, int b, BOOL p5, int p6, int p7);
 ```
 
-Fades out. Followed by `IS_SCREEN_FADING_OUT` / `IS_SCREEN_FADED_OUT`.
+Fades out and stays so until `_SCREEN_FADE_IN_TAGGED` is called with the same tag. `IS_SCREEN_FADING_OUT` is true at once,
+`IS_SCREEN_FADED_OUT` once the duration is over.
 
 ## Parameters
 

@@ -11,6 +11,8 @@ aliases: ["_GET_PED_MAX_ARMOUR"]
 float VI_GET_PED_VITAL_MAX(Ped p0, int p1);
 ```
 
+-1 when the ped has no such vital. Vital 1 is the armour, which only a vest gives.
+
 ## Parameters
 
 * **p0**:
