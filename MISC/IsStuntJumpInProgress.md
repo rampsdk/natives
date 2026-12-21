@@ -1,0 +1,11 @@
+---
+ns: MISC
+naming: third-party
+---
+
+## IS_STUNT_JUMP_IN_PROGRESS
+
+```c
+// 0xDF426314DCD4B02A
+BOOL IS_STUNT_JUMP_IN_PROGRESS();
+```

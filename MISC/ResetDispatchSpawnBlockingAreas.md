@@ -1,0 +1,11 @@
+---
+ns: MISC
+naming: third-party
+---
+
+## RESET_DISPATCH_SPAWN_BLOCKING_AREAS
+
+```c
+// 0x3A33291F0FB70F9A
+void RESET_DISPATCH_SPAWN_BLOCKING_AREAS();
+```

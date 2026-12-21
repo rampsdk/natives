@@ -1,0 +1,11 @@
+---
+ns: NETWORK
+naming: third-party
+---
+
+## _NETWORK_GET_GLOBAL_ENTITY_FLAGS
+
+```c
+// 0xFABC43C22287F902
+int _NETWORK_GET_GLOBAL_ENTITY_FLAGS();
+```

@@ -1,0 +1,11 @@
+---
+ns: PED
+naming: third-party
+---
+
+## _GET_NUM_RESERVED_AMBIENT_PEDS_READY
+
+```c
+// 0x887E6440A3E97AAD
+Hash _GET_NUM_RESERVED_AMBIENT_PEDS_READY();
+```

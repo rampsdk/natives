@@ -1,0 +1,11 @@
+---
+ns: STREAMING
+naming: third-party
+---
+
+## ENABLE_SWITCH_PAUSE_BEFORE_DESCENT
+
+```c
+// 0x634900612E798E5C
+void ENABLE_SWITCH_PAUSE_BEFORE_DESCENT();
+```

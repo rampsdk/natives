@@ -1,0 +1,21 @@
+---
+ns: TASK
+naming: inferred
+---
+
+## TASK_GOTO_ENTITY_OFFSET
+
+```c
+// 0x021421D81C64B00B
+void TASK_GOTO_ENTITY_OFFSET(Ped p0, Entity p1, int p2, float p3, float p4, float p5, int p6);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:
+* **p5**:
+* **p6**:

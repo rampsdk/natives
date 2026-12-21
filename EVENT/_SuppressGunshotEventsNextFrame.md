@@ -1,0 +1,11 @@
+---
+ns: EVENT
+naming: third-party
+---
+
+## _SUPPRESS_GUNSHOT_EVENTS_NEXT_FRAME
+
+```c
+// 0xAC6DFA7D490B7DAE
+void _SUPPRESS_GUNSHOT_EVENTS_NEXT_FRAME();
+```

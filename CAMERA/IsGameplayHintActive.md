@@ -1,0 +1,11 @@
+---
+ns: CAMERA
+naming: inferred
+---
+
+## IS_GAMEPLAY_HINT_ACTIVE
+
+```c
+// 0xFDDC69CD2E8ECC64
+BOOL IS_GAMEPLAY_HINT_ACTIVE();
+```

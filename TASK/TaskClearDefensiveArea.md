@@ -1,0 +1,15 @@
+---
+ns: TASK
+naming: corroborated
+---
+
+## TASK_CLEAR_DEFENSIVE_AREA
+
+```c
+// 0xCE2E6E826A593B95
+void TASK_CLEAR_DEFENSIVE_AREA(Ped p0);
+```
+
+## Parameters
+
+* **p0**:

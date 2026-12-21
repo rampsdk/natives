@@ -1,0 +1,16 @@
+---
+ns: VEHICLE
+naming: third-party
+---
+
+## SET_VEHICLE_DISABLE_HEIGHT_MAP_AVOIDANCE
+
+```c
+// 0x4BBD850EEB898E4A
+void SET_VEHICLE_DISABLE_HEIGHT_MAP_AVOIDANCE(Vehicle p0, BOOL p1);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:

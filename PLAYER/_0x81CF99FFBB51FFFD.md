@@ -1,0 +1,11 @@
+---
+ns: PLAYER
+naming: unnamed
+---
+
+## _0x81CF99FFBB51FFFD
+
+```c
+// 0x81CF99FFBB51FFFD
+BOOL _0x81CF99FFBB51FFFD();
+```

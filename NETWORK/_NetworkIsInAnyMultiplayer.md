@@ -1,0 +1,11 @@
+---
+ns: NETWORK
+naming: third-party
+---
+
+## _NETWORK_IS_IN_ANY_MULTIPLAYER
+
+```c
+// 0x3BCD389ECE902BE9
+int _NETWORK_IS_IN_ANY_MULTIPLAYER();
+```

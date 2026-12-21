@@ -1,0 +1,11 @@
+---
+ns: PLAYER
+naming: third-party
+---
+
+## _GET_RELATIONSHIP_LEVEL_INDEX
+
+```c
+// 0x079CC8ACD422F8FD
+int _GET_RELATIONSHIP_LEVEL_INDEX();
+```

@@ -1,0 +1,11 @@
+---
+ns: POPULATION
+naming: corroborated
+---
+
+## ENABLE_AMBIENT_ROAD_POPULATION
+
+```c
+// 0x1ADD715E436F420B
+void ENABLE_AMBIENT_ROAD_POPULATION();
+```

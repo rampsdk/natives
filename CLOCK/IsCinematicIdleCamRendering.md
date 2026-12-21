@@ -1,0 +1,11 @@
+---
+ns: CLOCK
+naming: inferred
+---
+
+## IS_CINEMATIC_IDLE_CAM_RENDERING
+
+```c
+// 0xE140157F368C1995
+BOOL IS_CINEMATIC_IDLE_CAM_RENDERING();
+```

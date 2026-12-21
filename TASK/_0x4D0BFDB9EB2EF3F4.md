@@ -1,0 +1,11 @@
+---
+ns: TASK
+naming: unnamed
+---
+
+## _0x4D0BFDB9EB2EF3F4
+
+```c
+// 0x4D0BFDB9EB2EF3F4
+BOOL _0x4D0BFDB9EB2EF3F4();
+```

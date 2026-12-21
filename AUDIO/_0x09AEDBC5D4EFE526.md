@@ -1,0 +1,11 @@
+---
+ns: AUDIO
+naming: unnamed
+---
+
+## _0x09AEDBC5D4EFE526
+
+```c
+// 0x09AEDBC5D4EFE526
+BOOL _0x09AEDBC5D4EFE526();
+```

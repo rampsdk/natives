@@ -1,0 +1,16 @@
+---
+ns: TASK
+naming: corroborated
+---
+
+## SET_DRIVE_TASK_CRUISE_SPEED
+
+```c
+// 0x82CE26F7A3647B42
+void SET_DRIVE_TASK_CRUISE_SPEED(Ped p0, float p1);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:

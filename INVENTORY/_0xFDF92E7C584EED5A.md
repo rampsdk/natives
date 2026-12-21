@@ -1,0 +1,11 @@
+---
+ns: INVENTORY
+naming: unnamed
+---
+
+## _0xFDF92E7C584EED5A
+
+```c
+// 0xFDF92E7C584EED5A
+BOOL _0xFDF92E7C584EED5A();
+```

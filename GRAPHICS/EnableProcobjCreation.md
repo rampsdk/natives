@@ -1,0 +1,12 @@
+---
+ns: GRAPHICS
+naming: inferred
+aliases: ["_END_BLOOD_TRAIL_DECALS"]
+---
+
+## ENABLE_PROCOBJ_CREATION
+
+```c
+// 0xE7A3904D7ED3EA9C
+void ENABLE_PROCOBJ_CREATION();
+```

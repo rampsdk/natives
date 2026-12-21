@@ -1,0 +1,11 @@
+---
+ns: PLAYER
+naming: third-party
+---
+
+## _IS_RELATIONSHIP_SCORE_MAXED
+
+```c
+// 0x66290311F0CBB909
+BOOL _IS_RELATIONSHIP_SCORE_MAXED();
+```

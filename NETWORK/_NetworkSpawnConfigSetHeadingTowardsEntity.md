@@ -1,0 +1,15 @@
+---
+ns: NETWORK
+naming: third-party
+---
+
+## _NETWORK_SPAWN_CONFIG_SET_HEADING_TOWARDS_ENTITY
+
+```c
+// 0x110CC45544E1373D
+void _NETWORK_SPAWN_CONFIG_SET_HEADING_TOWARDS_ENTITY(Entity p0);
+```
+
+## Parameters
+
+* **p0**:

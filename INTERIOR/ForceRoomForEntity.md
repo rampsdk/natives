@@ -1,0 +1,17 @@
+---
+ns: INTERIOR
+naming: corroborated
+---
+
+## FORCE_ROOM_FOR_ENTITY
+
+```c
+// 0xB36896BA43D65676
+void FORCE_ROOM_FOR_ENTITY(Entity p0, int p1, Hash p2);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:
+* **p2**:

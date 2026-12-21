@@ -1,0 +1,11 @@
+---
+ns: PLAYER
+naming: third-party
+---
+
+## _GET_CURRENT_PLAYER_CHARACTER
+
+```c
+// 0x726FFB7950D1EB82
+Hash _GET_CURRENT_PLAYER_CHARACTER();
+```

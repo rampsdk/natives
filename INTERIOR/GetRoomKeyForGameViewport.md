@@ -1,0 +1,11 @@
+---
+ns: INTERIOR
+naming: third-party
+---
+
+## GET_ROOM_KEY_FOR_GAME_VIEWPORT
+
+```c
+// 0xF2EDD71C5A9AE9B1
+int GET_ROOM_KEY_FOR_GAME_VIEWPORT();
+```

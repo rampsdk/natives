@@ -1,0 +1,15 @@
+---
+ns: NETWORK
+naming: third-party
+---
+
+## _NETWORK_SPAWN_CONFIG_SET_HEADING_TOWARDS_POSITION
+
+```c
+// 0x9949A125D979426A
+void _NETWORK_SPAWN_CONFIG_SET_HEADING_TOWARDS_POSITION(Vector3 p0);
+```
+
+## Parameters
+
+* **p0**:

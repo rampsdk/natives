@@ -1,0 +1,11 @@
+---
+ns: MISC
+naming: third-party
+---
+
+## _SHOULD_USE_METRIC_MEASUREMENTS_2
+
+```c
+// 0x45ADEEF5A743238A
+BOOL _SHOULD_USE_METRIC_MEASUREMENTS_2();
+```

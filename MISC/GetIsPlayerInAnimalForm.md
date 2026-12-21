@@ -1,0 +1,11 @@
+---
+ns: MISC
+naming: third-party
+---
+
+## GET_IS_PLAYER_IN_ANIMAL_FORM
+
+```c
+// 0xDDDB538E4C474272
+BOOL GET_IS_PLAYER_IN_ANIMAL_FORM();
+```

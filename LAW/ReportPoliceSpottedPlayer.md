@@ -1,0 +1,16 @@
+---
+ns: LAW
+naming: corroborated
+---
+
+## REPORT_POLICE_SPOTTED_PLAYER
+
+```c
+// 0x05963394343308C0
+void REPORT_POLICE_SPOTTED_PLAYER(Ped playerPed, int player);
+```
+
+## Parameters
+
+* **playerPed**:
+* **player**:

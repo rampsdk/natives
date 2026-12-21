@@ -1,0 +1,19 @@
+---
+ns: PED
+naming: corroborated
+---
+
+## SET_PED_DEFENSIVE_AREA_VOLUME
+
+```c
+// 0x7EBB327E03C24663
+void SET_PED_DEFENSIVE_AREA_VOLUME(Ped p0, int p1, BOOL p2, BOOL p3, BOOL p4);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:
+* **p4**:

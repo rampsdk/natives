@@ -1,0 +1,11 @@
+---
+ns: MISC
+naming: corroborated
+---
+
+## GET_PREV_WEATHER_TYPE_HASH_NAME
+
+```c
+// 0x4358CD16B414BD51
+Hash GET_PREV_WEATHER_TYPE_HASH_NAME();
+```

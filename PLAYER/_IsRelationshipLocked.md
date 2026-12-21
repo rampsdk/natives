@@ -1,0 +1,11 @@
+---
+ns: PLAYER
+naming: third-party
+---
+
+## _IS_RELATIONSHIP_LOCKED
+
+```c
+// 0x7FDE211BF54D8DD8
+BOOL _IS_RELATIONSHIP_LOCKED();
+```

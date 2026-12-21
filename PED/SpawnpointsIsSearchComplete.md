@@ -1,0 +1,11 @@
+---
+ns: PED
+naming: corroborated
+---
+
+## SPAWNPOINTS_IS_SEARCH_COMPLETE
+
+```c
+// 0xCD5AC2445A790414
+BOOL SPAWNPOINTS_IS_SEARCH_COMPLETE();
+```

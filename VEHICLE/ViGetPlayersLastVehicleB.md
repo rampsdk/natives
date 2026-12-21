@@ -1,0 +1,12 @@
+---
+ns: VEHICLE
+naming: verified
+aliases: ["GET_LAST_DRIVEN_VEHICLE"]
+---
+
+## VI_GET_PLAYERS_LAST_VEHICLE_B
+
+```c
+// 0x4696A1E656B0C1F5
+Vehicle VI_GET_PLAYERS_LAST_VEHICLE_B();
+```

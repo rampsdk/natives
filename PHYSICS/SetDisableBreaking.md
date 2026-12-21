@@ -1,0 +1,16 @@
+---
+ns: PHYSICS
+naming: corroborated
+---
+
+## SET_DISABLE_BREAKING
+
+```c
+// 0x9DF182A4A313E57B
+void SET_DISABLE_BREAKING(Entity p0, BOOL p1);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:

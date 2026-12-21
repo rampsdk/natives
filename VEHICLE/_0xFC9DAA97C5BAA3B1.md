@@ -1,0 +1,11 @@
+---
+ns: VEHICLE
+naming: unnamed
+---
+
+## _0xFC9DAA97C5BAA3B1
+
+```c
+// 0xFC9DAA97C5BAA3B1
+BOOL _0xFC9DAA97C5BAA3B1();
+```

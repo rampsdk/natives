@@ -1,0 +1,11 @@
+---
+ns: SCRIPT
+naming: third-party
+---
+
+## _BG_RELOAD_ALL_BACKGROUND_SCRIPTS
+
+```c
+// 0x05E7E4A941827EB3
+void _BG_RELOAD_ALL_BACKGROUND_SCRIPTS();
+```

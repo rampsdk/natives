@@ -1,0 +1,15 @@
+---
+ns: PATH
+naming: inferred
+---
+
+## SIMULATED_ROUTE_GET_ETA
+
+```c
+// 0x6111FBB121476EE9
+float SIMULATED_ROUTE_GET_ETA(int p0);
+```
+
+## Parameters
+
+* **p0**:

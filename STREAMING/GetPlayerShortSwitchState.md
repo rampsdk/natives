@@ -1,0 +1,11 @@
+---
+ns: STREAMING
+naming: third-party
+---
+
+## GET_PLAYER_SHORT_SWITCH_STATE
+
+```c
+// 0x619D2A7C39F89B95
+int GET_PLAYER_SHORT_SWITCH_STATE();
+```

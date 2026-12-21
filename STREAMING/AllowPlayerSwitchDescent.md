@@ -1,0 +1,11 @@
+---
+ns: STREAMING
+naming: third-party
+---
+
+## ALLOW_PLAYER_SWITCH_DESCENT
+
+```c
+// 0xD0C1413D14AC9171
+void ALLOW_PLAYER_SWITCH_DESCENT();
+```

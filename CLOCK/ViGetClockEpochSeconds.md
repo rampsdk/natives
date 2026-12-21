@@ -1,0 +1,12 @@
+---
+ns: CLOCK
+naming: verified
+aliases: ["_GET_SECONDS_SINCE_BASE_YEAR"]
+---
+
+## VI_GET_CLOCK_EPOCH_SECONDS
+
+```c
+// 0xED1BC94D87027417
+int VI_GET_CLOCK_EPOCH_SECONDS();
+```

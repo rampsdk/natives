@@ -1,0 +1,16 @@
+---
+ns: PED
+naming: corroborated
+---
+
+## SET_PED_WETNESS_HEIGHT
+
+```c
+// 0x2DA8E55FBB349BB8
+void SET_PED_WETNESS_HEIGHT(Ped p0, float p1);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:

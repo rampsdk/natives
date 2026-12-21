@@ -1,0 +1,11 @@
+---
+ns: CAMERA
+naming: inferred
+---
+
+## IS_CINEMATIC_CAM_SHAKING
+
+```c
+// 0xD2E611B48C32DFC7
+BOOL IS_CINEMATIC_CAM_SHAKING();
+```

@@ -1,0 +1,15 @@
+---
+ns: ENTITY
+naming: corroborated
+---
+
+## GET_ENTITY_TYPE
+
+```c
+// 0x5B994B1F68096953
+Hash GET_ENTITY_TYPE(Entity p0);
+```
+
+## Parameters
+
+* **p0**:

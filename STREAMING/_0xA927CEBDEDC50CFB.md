@@ -1,0 +1,11 @@
+---
+ns: STREAMING
+naming: unnamed
+---
+
+## _0xA927CEBDEDC50CFB
+
+```c
+// 0xA927CEBDEDC50CFB
+BOOL _0xA927CEBDEDC50CFB();
+```

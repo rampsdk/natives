@@ -1,0 +1,15 @@
+---
+ns: EVENT
+naming: third-party
+---
+
+## _SET_SHOCKING_EVENT_AUDIBLE_RANGE_MULTIPLIER_THIS_FRAME
+
+```c
+// 0xE2BC8358B4D4E576
+void _SET_SHOCKING_EVENT_AUDIBLE_RANGE_MULTIPLIER_THIS_FRAME(float p0);
+```
+
+## Parameters
+
+* **p0**:

@@ -1,0 +1,18 @@
+---
+ns: VEHICLE
+naming: corroborated
+---
+
+## GET_CLOSEST_VEHICLE
+
+```c
+// 0xC9BAE7E4AD0BA2FC
+Vehicle GET_CLOSEST_VEHICLE(Vector3 p0, float p1, Hash64 p2, int p3);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:

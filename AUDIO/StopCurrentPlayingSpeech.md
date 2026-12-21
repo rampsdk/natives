@@ -1,0 +1,16 @@
+---
+ns: AUDIO
+naming: corroborated
+---
+
+## STOP_CURRENT_PLAYING_SPEECH
+
+```c
+// 0x907E26F2862D0F19
+void STOP_CURRENT_PLAYING_SPEECH(Ped p0, int p1);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:

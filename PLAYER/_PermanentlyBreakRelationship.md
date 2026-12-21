@@ -1,0 +1,11 @@
+---
+ns: PLAYER
+naming: third-party
+---
+
+## _PERMANENTLY_BREAK_RELATIONSHIP
+
+```c
+// 0x5D4685E6C5EFEE4F
+void _PERMANENTLY_BREAK_RELATIONSHIP();
+```

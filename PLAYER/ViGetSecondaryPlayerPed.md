@@ -1,0 +1,12 @@
+---
+ns: PLAYER
+naming: verified
+aliases: ["_GET_PARTNER_PED"]
+---
+
+## VI_GET_SECONDARY_PLAYER_PED
+
+```c
+// 0xDA47D31E9BE29968
+Ped VI_GET_SECONDARY_PLAYER_PED();
+```

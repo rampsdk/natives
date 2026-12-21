@@ -1,0 +1,11 @@
+---
+ns: GRAPHICS
+naming: inferred
+---
+
+## GET_USINGNIGHTVISION
+
+```c
+// 0x52ABE06D336CE110
+BOOL GET_USINGNIGHTVISION();
+```

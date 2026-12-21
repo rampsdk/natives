@@ -1,0 +1,16 @@
+---
+ns: VEHICLE
+naming: corroborated
+---
+
+## SET_VEHICLE_LIMIT_SPEED_WHEN_PLAYER_INACTIVE
+
+```c
+// 0x79114035708A6BE3
+void SET_VEHICLE_LIMIT_SPEED_WHEN_PLAYER_INACTIVE(Vehicle p0, BOOL p1);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:

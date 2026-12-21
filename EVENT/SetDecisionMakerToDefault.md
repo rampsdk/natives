@@ -1,0 +1,15 @@
+---
+ns: EVENT
+naming: corroborated
+---
+
+## SET_DECISION_MAKER_TO_DEFAULT
+
+```c
+// 0x7C7049199463A3C7
+void SET_DECISION_MAKER_TO_DEFAULT(Ped ped);
+```
+
+## Parameters
+
+* **ped**:

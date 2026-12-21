@@ -1,0 +1,11 @@
+---
+ns: PLAYER
+naming: verified
+---
+
+## GET_PLAYERS_LAST_VEHICLE
+
+```c
+// 0xF4F4E615D069188D
+Vehicle GET_PLAYERS_LAST_VEHICLE();
+```

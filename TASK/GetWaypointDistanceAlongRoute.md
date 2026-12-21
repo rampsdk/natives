@@ -1,0 +1,16 @@
+---
+ns: TASK
+naming: corroborated
+---
+
+## GET_WAYPOINT_DISTANCE_ALONG_ROUTE
+
+```c
+// 0x789C1B685A4896FA
+float GET_WAYPOINT_DISTANCE_ALONG_ROUTE(int p0, int p1);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:

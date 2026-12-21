@@ -1,0 +1,11 @@
+---
+ns: STREAMING
+naming: third-party
+---
+
+## ALLOW_PLAYER_SWITCH_OUTRO
+
+```c
+// 0xD40E14D34DE9A5BE
+void ALLOW_PLAYER_SWITCH_OUTRO();
+```

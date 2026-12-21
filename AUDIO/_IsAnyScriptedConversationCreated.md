@@ -1,0 +1,15 @@
+---
+ns: AUDIO
+naming: third-party
+---
+
+## _IS_ANY_SCRIPTED_CONVERSATION_CREATED
+
+```c
+// 0xF9B42C6F01A39E88
+BOOL _IS_ANY_SCRIPTED_CONVERSATION_CREATED(BOOL p0);
+```
+
+## Parameters
+
+* **p0**:

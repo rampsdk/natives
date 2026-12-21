@@ -1,0 +1,15 @@
+---
+ns: ENTITY
+naming: corroborated
+---
+
+## GET_CARRIABLE_ENTITY_STATE
+
+```c
+// 0x3C9102249E6EBDF6
+Hash GET_CARRIABLE_ENTITY_STATE(Entity p0);
+```
+
+## Parameters
+
+* **p0**:

@@ -1,0 +1,11 @@
+---
+ns: UNKNOWN
+naming: unnamed
+---
+
+## _0xFC1AC7DA6AC6BC36
+
+```c
+// 0xFC1AC7DA6AC6BC36
+BOOL _0xFC1AC7DA6AC6BC36();
+```

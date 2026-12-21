@@ -1,0 +1,18 @@
+---
+ns: WEAPON
+naming: corroborated
+---
+
+## SET_PED_DROPS_INVENTORY_WEAPON
+
+```c
+// 0xFF803F19DF75E777
+void SET_PED_DROPS_INVENTORY_WEAPON(Entity p0, Hash p1, Vector3 p2, BOOL p3);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:
+* **p2**:
+* **p3**:

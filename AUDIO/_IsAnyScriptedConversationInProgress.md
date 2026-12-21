@@ -1,0 +1,15 @@
+---
+ns: AUDIO
+naming: third-party
+---
+
+## _IS_ANY_SCRIPTED_CONVERSATION_IN_PROGRESS
+
+```c
+// 0xA284EF8E7B88B751
+BOOL _IS_ANY_SCRIPTED_CONVERSATION_IN_PROGRESS(BOOL p0);
+```
+
+## Parameters
+
+* **p0**:

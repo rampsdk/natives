@@ -1,0 +1,16 @@
+---
+ns: GRAPHICS
+naming: corroborated
+---
+
+## SET_PARTICLE_FX_LOOPED_ALPHA
+
+```c
+// 0xDCB08FAB77879189
+void SET_PARTICLE_FX_LOOPED_ALPHA(int p0, float p1);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:

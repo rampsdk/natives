@@ -1,0 +1,16 @@
+---
+ns: PHYSICS
+naming: corroborated
+---
+
+## SET_DISABLE_FRAG_DAMAGE
+
+```c
+// 0xDE3E9304FE45C512
+void SET_DISABLE_FRAG_DAMAGE(Entity p0, BOOL p1);
+```
+
+## Parameters
+
+* **p0**:
+* **p1**:

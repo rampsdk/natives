@@ -1,0 +1,15 @@
+---
+ns: PED
+naming: third-party
+---
+
+## _GET_CURRENT_DEFENSE_AGAINST_PLAYERS_MODIFIER
+
+```c
+// 0x28911C5889C05756
+float _GET_CURRENT_DEFENSE_AGAINST_PLAYERS_MODIFIER(Ped p0);
+```
+
+## Parameters
+
+* **p0**:

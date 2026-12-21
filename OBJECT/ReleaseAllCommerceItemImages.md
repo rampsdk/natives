@@ -1,0 +1,11 @@
+---
+ns: OBJECT
+naming: inferred
+---
+
+## RELEASE_ALL_COMMERCE_ITEM_IMAGES
+
+```c
+// 0x5B9DDC114B38F026
+void RELEASE_ALL_COMMERCE_ITEM_IMAGES();
+```

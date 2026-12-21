@@ -1,0 +1,11 @@
+---
+ns: ENTITY
+naming: unnamed
+---
+
+## _0xE77C20FCE7C8AA9F
+
+```c
+// 0xE77C20FCE7C8AA9F
+BOOL _0xE77C20FCE7C8AA9F();
+```

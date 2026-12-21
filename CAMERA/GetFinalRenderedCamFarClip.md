@@ -1,0 +1,11 @@
+---
+ns: CAMERA
+naming: third-party
+---
+
+## GET_FINAL_RENDERED_CAM_FAR_CLIP
+
+```c
+// 0x8F2AF5909D142522
+float GET_FINAL_RENDERED_CAM_FAR_CLIP();
+```
